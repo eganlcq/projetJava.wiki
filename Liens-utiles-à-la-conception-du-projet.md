@@ -1,4 +1,11 @@
 **## Liens utiles à la conception du projet**
 * [Comment afficher une fenêtre](https://openclassrooms.com/courses/apprenez-a-programmer-en-java/notre-premiere-fenetre)
-* [Comment utiliser un canvas pour afficher une image dans la fenêtre](https://www.tutorialspoint.com/awt/awt_canvas.htm)
+* [Comment utiliser un canvas pour afficher du contenu dans la fenêtre](https://www.tutorialspoint.com/awt/awt_canvas.htm)
 * [Comment utiliser les bufferstrategy pour empêcher le "clignotement" des animations](https://docs.oracle.com/javase/7/docs/api/java/awt/image/BufferStrategy.html)
+* [Indique comment effectuer des tâches simultanément](https://openclassrooms.com/courses/apprenez-a-programmer-en-java/executer-des-taches-simultanement)
+* [Base de n'importe quel jeu, une boucle infinie d'update et de rendu (game loop)](http://www.java-gaming.org/index.php?topic=24220.0)
+* [Comment afficher une image à partir d'une ressource se trouvant dans ses dossiers](https://docs.oracle.com/javase/tutorial/2d/images/drawimage.html)
+* [Utilisation de spritesheet pour gestion des animations](https://gamedevelopment.tutsplus.com/tutorials/an-introduction-to-spritesheet-animation--gamedev-13099)
+* [Permet d'imposer une limite d'images par seconde](https://www.youtube.com/watch?v=4ZYnezgz62s)
+* [Permet de donner une idée générale de ce que représente "l'état" du jeu](https://www.javacodegeeks.com/2013/08/state-design-pattern-in-java-example-tutorial.html)
+* [Permet d'utiliser le clavier pour les contrôles](http://b.kostrzewa.free.fr/java/td-evenements/tdclavier.html)
