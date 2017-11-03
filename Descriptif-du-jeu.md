@@ -14,16 +14,16 @@ Lors du lancement de l'application, l'utilisateur devra tout d'abord choisir sa 
 
 Il aura le choix entre : 
 
-		* Guerrier : Inffligera de gros dégâts au corps à corps , bénéficiera d'une attaque spéciale.
+		* Guerrier : Infligera de gros dégâts au corps à corps , bénéficiera d'une attaque spéciale.
 			     Armes : hache + bouclier.
 
-		* Assassin : Inffligera des dégâts modérés au corps à corps , bénéficiera également d'une attaque spéciale 
+		* Assassin : Infligera des dégâts modérés au corps à corps , bénéficiera également d'une attaque spéciale 
                              Armes : double dague.
 
-		* Mage : Inffligera de lourds dégâts magiques à distance mais de très faibles dégâts au corps à corps.
+		* Mage : Infligera de lourds dégâts magiques à distance mais de très faibles dégâts au corps à corps.
 			 Armes : Bâton magique + épée.
 
-		* Clerc : Inffligera de faibles dégâts au corps à corps, Une puissante attaque magique à distance, mais sa spécialité sera la régénération de sa vie.
+		* Clerc : Infligera de faibles dégâts au corps à corps, Une puissante attaque magique à distance, mais sa spécialité sera la régénération de sa vie.
 		          Armes : Catalyseur + masse.
 
 			
