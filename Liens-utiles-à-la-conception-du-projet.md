@@ -13,3 +13,4 @@
 * [Charger une série de case grâce à un fichier texte (n°1)](https://www.youtube.com/watch?v=rWzINXeC0lY)
 * [Charger une série de case grâce à un fichier texte (n°2)](http://www.java-gaming.org/index.php?topic=23829.0)
 * [Lire un fichier texte ligne par ligne](https://openclassrooms.com/forum/sujet/lire-dans-un-fichier-ligne-par-ligne)
+* [Manipuler des chaînes de caractère de manière éfficace](http://www.ukonline.be/programmation/java/tutoriel/strings/chapitre1/page4.php)
