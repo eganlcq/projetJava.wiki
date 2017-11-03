@@ -10,3 +10,5 @@
 * [Permet de donner une idée générale de ce que représente "l'état" du jeu](https://www.javacodegeeks.com/2013/08/state-design-pattern-in-java-example-tutorial.html)
 * [Permet d'utiliser le clavier pour les contrôles](http://b.kostrzewa.free.fr/java/td-evenements/tdclavier.html)
 * [Permet de split du texte en fonction des espaces](https://stackoverflow.com/questions/225337/how-do-i-split-a-string-with-any-whitespace-chars-as-delimiters)
+* [Charger une série de case grâce à un fichier texte (n°1)](https://www.youtube.com/watch?v=rWzINXeC0lY)
+[Charger une série de case grâce à un fichier texte (n°2)](http://www.java-gaming.org/index.php?topic=23829.0)
