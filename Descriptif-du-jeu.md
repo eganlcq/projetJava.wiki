@@ -15,7 +15,7 @@ Lors du lancement de l'application, l'utilisateur devra tout d'abord choisir sa 
 
 Il aura le choix entre : 
 
-* <ul>Guerrier :
+<ul>Guerrier :
 <li>Infligera de gros dégâts au corps à corps , bénéficiera d'une attaque spéciale.</li>
 <li>Armes : hache + bouclier.</pli></ul>
 
