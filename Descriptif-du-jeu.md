@@ -15,8 +15,9 @@ Lors du lancement de l'application, l'utilisateur devra tout d'abord choisir sa 
 
 Il aura le choix entre : 
 
-* Guerrier : * Infligera de gros dégâts au corps à corps , bénéficiera d'une attaque spéciale.
-	     * Armes : hache + bouclier.
+* Guerrier : 
+<p>Infligera de gros dégâts au corps à corps , bénéficiera d'une attaque spéciale.</p>
+<p>Armes : hache + bouclier.</p>
 
 * Assassin : Infligera des dégâts modérés au corps à corps , bénéficiera également d'une attaque spéciale 
                              Armes : double dague.
