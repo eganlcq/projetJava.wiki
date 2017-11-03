@@ -12,3 +12,4 @@
 * [Permet de split du texte en fonction des espaces](https://stackoverflow.com/questions/225337/how-do-i-split-a-string-with-any-whitespace-chars-as-delimiters)
 * [Charger une série de case grâce à un fichier texte (n°1)](https://www.youtube.com/watch?v=rWzINXeC0lY)
 * [Charger une série de case grâce à un fichier texte (n°2)](http://www.java-gaming.org/index.php?topic=23829.0)
+* [Lire un fichier texte ligne par ligne](https://openclassrooms.com/forum/sujet/lire-dans-un-fichier-ligne-par-ligne)
