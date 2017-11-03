@@ -57,7 +57,7 @@ Chaque fois que le personnage entrera dans la zone de vue d'un monstre, l'interf
                      L'assassin, lui, aura un sort de pyromancie comme second sort.<br>
 			 Le clerc aura un sort de vie et une attaque magique en guise de second sort.
 
-<h3>* Objet :</h3> Si cette option est choisie, une nouvelle fenêtre apparaîtra, et l'utilisateur choisira l'objet qu'il souhaite utiliser.
+<h3>* Objet :</h3> Si cette option est choisie, une nouvelle fenêtre apparaîtra, et l'utilisateur choisira l'objet qu'il souhaite utiliser.<br>
                           Parmi ces objets, il y aura : les fioles d'estus, les fioles d'estus cendreuses.
 
 <hr><br>
