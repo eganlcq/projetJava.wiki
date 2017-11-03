@@ -1,7 +1,7 @@
 Mellini Luca / Lecocq Egan
 
 
-***-- Pixel Souls --***
+<p align="center">***-- Pixel Souls --***</p>
 
 
      
