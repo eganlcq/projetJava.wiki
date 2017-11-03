@@ -9,3 +9,4 @@
 * [Permet d'imposer une limite d'images par seconde](https://www.youtube.com/watch?v=4ZYnezgz62s)
 * [Permet de donner une idée générale de ce que représente "l'état" du jeu](https://www.javacodegeeks.com/2013/08/state-design-pattern-in-java-example-tutorial.html)
 * [Permet d'utiliser le clavier pour les contrôles](http://b.kostrzewa.free.fr/java/td-evenements/tdclavier.html)
+* [Permet de split du texte en fonction des espaces](https://stackoverflow.com/questions/225337/how-do-i-split-a-string-with-any-whitespace-chars-as-delimiters)
