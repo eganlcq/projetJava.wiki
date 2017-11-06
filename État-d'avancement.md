@@ -11,3 +11,13 @@ Jusqu'à présent, nous avons réussi à :
 * la bouger grâce à des touches directionnelles sur le clavier
 
 * fixer une frame à 60
+
+# 06/11/2017
+
+Nous avons réussi à : 
+
+* Générer une map avec un fichier texte
+
+* Faire la différence entre une case du jeu et une entité du jeu (+ implémentation)
+
+Nous avons changé de plan et donc passé sur un jeu plus facile à implémenter par manque de temps mais reprenant les même acquis que l'objectif précédant 
