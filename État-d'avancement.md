@@ -21,3 +21,9 @@ Nous avons réussi à :
 * Faire la différence entre une case du jeu et une entité du jeu (+ implémentation)
 
 Nous avons changé de plan et donc passé sur un jeu plus facile à implémenter par manque de temps mais reprenant les même acquis que l'objectif précédant 
+
+# 09/11/2017
+
+Nous avons réussi à : 
+
+* Implémenter les collisions dans le jeu
