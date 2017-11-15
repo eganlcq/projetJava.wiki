@@ -28,6 +28,8 @@ Nous avons réussi à :
 
 * Implémenter les collisions dans le jeu
 
+* Création du diagramme UML
+
 
 # 15/11/17
 
