@@ -36,3 +36,9 @@ Nous avons réussi à :
 * Suppression du temps réel
 
 * implémentation du modèle MVC 
+
+# 22/11/17
+
+* Implémentation des entités ennemies 
+
+* Implémentation des collisions entre le joueur et les entités ennemies
