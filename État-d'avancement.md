@@ -42,3 +42,9 @@ Nous avons réussi à :
 * Implémentation des entités ennemies 
 
 * Implémentation des collisions entre le joueur et les entités ennemies
+
+# 26/11/17
+
+* Implémentation de l'interface console <br>
+(Génération d'une map, Implémentation des collisions, Déplacement du joueur)
+
