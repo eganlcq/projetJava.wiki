@@ -48,3 +48,9 @@ Nous avons réussi à :
 * Implémentation de l'interface console <br>
 (Génération d'une map, Implémentation des collisions, Déplacement du joueur)
 
+# 26/11/17
+
+* Implémentation de la case d'arrivée en console
+
+* Implémentation des collisions entre le joueur et les ennemis en console
+
