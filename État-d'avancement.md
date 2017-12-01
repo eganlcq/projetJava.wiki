@@ -54,3 +54,8 @@ Nous avons réussi à :
 
 * Implémentation des collisions entre le joueur et les ennemis en console
 
+# 30/11/17
+
+* Implémentation d'une arrayList pour créer plusieurs ennemis avec plus de facilité
+
+* Implémentation d'une méthode pour générer plusieurs mondes successifs en console
