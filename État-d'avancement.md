@@ -61,3 +61,9 @@ Nous avons réussi à :
 * Implémentation d'une méthode pour générer plusieurs mondes successifs en console
 
 * Mise à jour du diagramme UML
+
+# 03/12/2017
+
+* Affichage du monde GUI et Console à partir d'un seul fichier texte 
+
+* Synchronisation des mouvements du joueur en console et en GUI
