@@ -60,4 +60,4 @@ Nous avons réussi à :
 
 * Implémentation d'une méthode pour générer plusieurs mondes successifs en console
 
-* Mis à jour du diagramme UML
+* Mise à jour du diagramme UML
