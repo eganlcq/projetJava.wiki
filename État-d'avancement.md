@@ -59,3 +59,5 @@ Nous avons réussi à :
 * Implémentation d'une arrayList pour créer plusieurs ennemis avec plus de facilité
 
 * Implémentation d'une méthode pour générer plusieurs mondes successifs en console
+
+* Mis à jour du diagramme UML
