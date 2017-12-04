@@ -67,3 +67,9 @@ Nous avons réussi à :
 * Affichage du monde GUI et Console à partir d'un seul fichier texte 
 
 * Synchronisation des mouvements du joueur en console et en GUI
+
+# 04/12/2017
+
+* Synchronisation des mouvements de l'ennemi en console et en GUI
+
+* Optimisation du code
