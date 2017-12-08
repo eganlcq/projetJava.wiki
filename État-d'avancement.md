@@ -73,3 +73,9 @@ Nous avons réussi à :
 * Synchronisation des mouvements de l'ennemi en console et en GUI
 
 * Optimisation du code
+
+# 08/12/2017
+
+* Création d'une array-list pour les ennemis
+
+* Optimisation du système de collisions
