@@ -79,3 +79,7 @@ Nous avons réussi à :
 * Création d'une array-list pour les ennemis
 
 * Optimisation du système de collisions
+
+* Réduction du nombre de thread utilisé (= Optimisation des performances)
+
+* Implémentation de la case d'arrivée en GUI
