@@ -83,3 +83,11 @@ Nous avons réussi à :
 * Réduction du nombre de thread utilisé (= Optimisation des performances)
 
 * Implémentation de la case d'arrivée en GUI
+
+# 10/12/2017
+
+* Suppression du système de collision entre les ennemis et l'environnement
+
+* Implémentation d'autres niveaux
+
+* Optimisation du code
