@@ -91,3 +91,5 @@ Nous avons réussi à :
 * Implémentation d'autres niveaux
 
 * Optimisation du code
+
+* Mise à jour de la Javadoc
