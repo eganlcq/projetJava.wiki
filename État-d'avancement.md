@@ -93,3 +93,5 @@ Nous avons réussi à :
 * Optimisation du code
 
 * Mise à jour de la Javadoc
+
+* Mise à jour du diagramme UML
