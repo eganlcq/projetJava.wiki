@@ -15,3 +15,4 @@
 * [Lire un fichier texte ligne par ligne](https://openclassrooms.com/forum/sujet/lire-dans-un-fichier-ligne-par-ligne)
 * [Manipuler des chaînes de caractère de manière éfficace](http://www.ukonline.be/programmation/java/tutoriel/strings/chapitre1/page4.php)
 * [Détection de collisions entre 2 entités](https://docs.oracle.com/javase/7/docs/api/java/awt/Rectangle.html)
+* [Afficher du texte dans un espace GUI](https://www.youtube.com/watch?v=HEMmf0_aUYM)
