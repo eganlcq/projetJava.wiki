@@ -95,3 +95,7 @@ Nous avons réussi à :
 * Mise à jour de la Javadoc
 
 * Mise à jour du diagramme UML
+
+# 11/12/2017
+
+* Implémentation d'un système de score et de timer
