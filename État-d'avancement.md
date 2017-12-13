@@ -99,3 +99,7 @@ Nous avons réussi à :
 # 11/12/2017
 
 * Implémentation d'un système de score et de timer
+
+# 13/12/17
+
+* Implémentation des différentes musiques du jeu
