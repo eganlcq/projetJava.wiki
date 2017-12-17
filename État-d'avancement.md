@@ -103,3 +103,8 @@ Nous avons réussi à :
 # 13/12/17
 
 * Implémentation des différentes musiques du jeu
+
+# 17/12/17
+
+* Implémentation des tests JUnits
+* Ajout de nouveaux niveaux
