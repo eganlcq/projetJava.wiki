@@ -108,3 +108,8 @@ Nous avons réussi à :
 
 * Implémentation des tests JUnits
 * Ajout de nouveaux niveaux
+
+# 18/12/2017
+
+* Création de nouveaux niveaux
+* Mise à jour de la JavaDoc
