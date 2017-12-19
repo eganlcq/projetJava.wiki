@@ -106,7 +106,7 @@ Nous avons réussi à :
 
 # 17/12/17
 
-* Implémentation des tests JUnits
+* Implémentation des tests unitaires
 * Ajout de nouveaux niveaux
 
 # 18/12/2017
