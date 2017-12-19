@@ -8,5 +8,5 @@ Seules 4 touches directionnelles seront utiles au maniement du joueur.<br>
 
 * le touche "Z" : permettra au joueur de se déplacer vers le haut ;<br>
 * le touche "Q" : permettra au joueur de se déplacer vers la gauche ;<br>
-* le touche "S" : permettra au joueur de se déplacer vers la droite ;<br>
-* le touche "D" : permettra au joueur de se déplacer vers le bas ;<br>
+* le touche "S" : permettra au joueur de se déplacer vers le bas ;<br>
+* le touche "D" : permettra au joueur de se déplacer vers la droite ;<br>
