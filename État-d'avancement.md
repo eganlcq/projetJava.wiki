@@ -113,3 +113,7 @@ Nous avons réussi à :
 
 * Création de nouveaux niveaux
 * Mise à jour de la JavaDoc
+
+# 19/12/2017
+
+* Création du diagramme UML final
