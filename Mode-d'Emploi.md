@@ -1,5 +1,10 @@
 ***<h1 align="center">-- Mode d'Emploi --</h1>***
 
+Tout d'abord, pour pouvoir avoir accès aux ressources, suivez les instructions suivantes:<br><br>
+
+Project -> Properties -> Java Build Path -> Librairies -> Add Class Folder -> cocher le folder "res"<br><br>
+
+Allez ensuite dans la classe "Launcher" du Package "main" et lancez l'application.<br>
 Une fois l'application lancée, le joueur apparaîtra automatiquement au premier niveau, qui sera le niveau par défaut.<br>
 Chaque fois que le joueur réussira un niveau, il sera automatiquement propulsé au niveau suivant.<br>
 Ceci se répétera jusqu'à ce que le joueur ait réussi l'entièreté des niveaux.<br>
