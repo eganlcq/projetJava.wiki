@@ -2,7 +2,7 @@
 
 Tout d'abord, pour pouvoir avoir accès aux ressources, suivez les instructions suivantes:<br><br>
 
-Project -> Properties -> Java Build Path -> Librairies -> Add Class Folder -> cocher le folder "res"<br><br>
+Project -> Properties -> Java Build Path -> Librairies -> Add Class Folder -> cochez le folder "res"<br><br>
 
 Allez ensuite dans la classe "Launcher" du Package "main" et lancez l'application.<br>
 Une fois l'application lancée, le joueur apparaîtra automatiquement au premier niveau, qui sera le niveau par défaut.<br>
