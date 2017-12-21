@@ -4,6 +4,8 @@ Tout d'abord, pour pouvoir avoir accès aux ressources, suivez les instructions 
 
 Project -> Properties -> Java Build Path -> Librairies -> Add Class Folder -> cochez le folder "res"<br><br>
 
+Si vous n’avez pas la même version d’eclipse que nous, supprimez la librairie JUnit 4 présente et réinstallez-là, cela devrait fonctionner après ceci.
+
 Allez ensuite dans la classe "Launcher" du Package "main" et lancez l'application.<br>
 Une fois l'application lancée, le joueur apparaîtra automatiquement au premier niveau, qui sera le niveau par défaut.<br>
 Chaque fois que le joueur réussira un niveau, il sera automatiquement propulsé au niveau suivant.<br>
