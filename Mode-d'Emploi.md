@@ -13,7 +13,7 @@ Ceci se répétera jusqu'à ce que le joueur ait réussi l'entièreté des nivea
 
 Seules 4 touches directionnelles seront utiles au maniement du joueur.<br>
 
-* le touche "Z" : permettra au joueur de se déplacer vers le haut ;<br>
-* le touche "Q" : permettra au joueur de se déplacer vers la gauche ;<br>
-* le touche "S" : permettra au joueur de se déplacer vers le bas ;<br>
-* le touche "D" : permettra au joueur de se déplacer vers la droite ;<br>
+* la touche "Z" : permettra au joueur de se déplacer vers le haut ;<br>
+* la touche "Q" : permettra au joueur de se déplacer vers la gauche ;<br>
+* la touche "S" : permettra au joueur de se déplacer vers le bas ;<br>
+* la touche "D" : permettra au joueur de se déplacer vers la droite ;<br>
